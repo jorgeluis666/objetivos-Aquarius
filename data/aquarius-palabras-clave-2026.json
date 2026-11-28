@@ -38232,7 +38232,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 90,
+          "impressions": 96,
           "cost": 10.3,
           "clicks": 8,
           "conversions": 1
@@ -38357,7 +38357,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 94,
+          "impressions": 96,
           "cost": 9.38,
           "clicks": 3,
           "conversions": 2
@@ -38494,9 +38494,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 496,
-          "cost": 81.73,
-          "clicks": 48,
+          "impressions": 503,
+          "cost": 84.21,
+          "clicks": 49,
           "conversions": 6
         },
         {
@@ -38596,9 +38596,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 271,
-          "cost": 53.86,
-          "clicks": 25,
+          "impressions": 275,
+          "cost": 55.98,
+          "clicks": 27,
           "conversions": 9
         },
         {
@@ -39065,7 +39065,7 @@
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
           "status": "UNKNOWN",
           "reasons": "AD_GROUP_CRITERION_LOW_QUALITY",
-          "impressions": 7,
+          "impressions": 8,
           "cost": 0,
           "clicks": 0,
           "conversions": 0,
@@ -39305,9 +39305,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
-          "impressions": 377,
-          "cost": 13,
-          "clicks": 12,
+          "impressions": 389,
+          "cost": 14.34,
+          "clicks": 13,
           "conversions": 0
         },
         {
@@ -39384,9 +39384,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
-          "impressions": 5109,
-          "cost": 204.62,
-          "clicks": 240,
+          "impressions": 5286,
+          "cost": 215.78,
+          "clicks": 249,
           "conversions": 6
         },
         {
@@ -39406,7 +39406,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
-          "impressions": 105,
+          "impressions": 109,
           "cost": 8.16,
           "clicks": 7,
           "conversions": 0
@@ -39763,10 +39763,10 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "status": "Apto",
-          "impressions": 12,
-          "cost": 9.49,
-          "clicks": 2,
-          "conversions": 1
+          "impressions": 18,
+          "cost": 14.91,
+          "clicks": 4,
+          "conversions": 2
         },
         {
           "keyword": "\"valuación comercial de activos\"",
@@ -39857,7 +39857,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "status": "Apto",
-          "impressions": 97,
+          "impressions": 98,
           "cost": 33.99,
           "clicks": 10,
           "conversions": 2,
@@ -39984,7 +39984,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "status": "Apto",
-          "impressions": 678,
+          "impressions": 686,
           "cost": 149.34,
           "clicks": 48,
           "conversions": 4
@@ -41364,7 +41364,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "status": "Apto",
-          "impressions": 59,
+          "impressions": 64,
           "cost": 3.01,
           "clicks": 2,
           "conversions": 0
@@ -41900,7 +41900,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "status": "Apto",
-          "impressions": 64,
+          "impressions": 66,
           "cost": 7.22,
           "clicks": 2,
           "conversions": 1,
@@ -41912,9 +41912,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "status": "Apto",
-          "impressions": 870,
-          "cost": 197.1,
-          "clicks": 68,
+          "impressions": 929,
+          "cost": 219.66,
+          "clicks": 70,
           "conversions": 4,
           "qualityScore": 4
         },
@@ -42875,7 +42875,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "Apto",
-          "impressions": 0,
+          "impressions": 2,
           "cost": 0,
           "clicks": 0,
           "conversions": 0
@@ -42886,7 +42886,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "Apto",
-          "impressions": 128,
+          "impressions": 136,
           "cost": 47.58,
           "clicks": 8,
           "conversions": 0
@@ -42897,7 +42897,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "Apto",
-          "impressions": 53,
+          "impressions": 54,
           "cost": 70.19,
           "clicks": 7,
           "conversions": 0
@@ -43208,7 +43208,7 @@
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "UNKNOWN",
           "reasons": "AD_GROUP_CRITERION_LOW_QUALITY",
-          "impressions": 189,
+          "impressions": 196,
           "cost": 139.49,
           "clicks": 19,
           "conversions": 0,
@@ -43221,7 +43221,7 @@
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "UNKNOWN",
           "reasons": "AD_GROUP_CRITERION_LOW_QUALITY",
-          "impressions": 106,
+          "impressions": 108,
           "cost": 42.56,
           "clicks": 5,
           "conversions": 0,
@@ -43953,7 +43953,7 @@
   "drive": {
     "folderId": "1bhxYOpSsRq2l8W8BGu_fb99-Ur73DdCO",
     "discovery": "apps script",
-    "lastSync": "2026-11-28T11:29:40Z",
+    "lastSync": "2026-11-28T18:25:33Z",
     "files": [
       {
         "id": "17oCEc4yhZfWSY8y_km3IPYb0hmH2VKHBXOi60LvHd0w",
@@ -43998,12 +43998,12 @@
       {
         "id": "1CdpbN92kjkzNcxeI4XyHcY2vnmjpx7brbi1KRJVA_P0",
         "name": "Aquarius KW noviembre 2026",
-        "modifiedTime": "2026-11-28T11:11:48.395Z"
+        "modifiedTime": "2026-11-28T18:11:41.866Z"
       },
       {
         "id": "1jWXvL4r3UyYAk3g8kEd6N_0jTnL-fxnL7InNAPil0XI",
         "name": "Aquarius KW octubre 2026",
-        "modifiedTime": "2026-11-28T11:11:04.384Z"
+        "modifiedTime": "2026-11-28T18:10:54.708Z"
       },
       {
         "id": "1tJ7B5yQydbvGxOczu0XxnAoot8ew7_vZjFOJOU3cabw",
