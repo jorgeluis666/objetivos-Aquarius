@@ -18046,8 +18046,7 @@
           "impressions": 8,
           "cost": 0,
           "clicks": 0,
-          "conversions": 0,
-          "qualityScore": 3
+          "conversions": 0
         },
         {
           "keyword": "\"gestión de activos fijos\"",
@@ -18118,8 +18117,7 @@
           "impressions": 0,
           "cost": 0,
           "clicks": 0,
-          "conversions": 0,
-          "qualityScore": 3
+          "conversions": 0
         },
         {
           "keyword": "Control de activos fijos",
@@ -24295,7 +24293,7 @@
       "driveFileId": "1CdpbN92kjkzNcxeI4XyHcY2vnmjpx7brbi1KRJVA_P0",
       "period": {
         "start": "2026-11-01",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "keywords": [
         {
@@ -37707,8 +37705,7 @@
           "impressions": 0,
           "cost": 0,
           "clicks": 0,
-          "conversions": 0,
-          "qualityScore": 3
+          "conversions": 0
         },
         {
           "keyword": "\"gestión de activos fijos\"",
@@ -37779,8 +37776,7 @@
           "impressions": 0,
           "cost": 0,
           "clicks": 0,
-          "conversions": 0,
-          "qualityScore": 3
+          "conversions": 0
         },
         {
           "keyword": "Control de activos fijos",
@@ -38494,7 +38490,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 504,
+          "impressions": 509,
           "cost": 84.21,
           "clicks": 49,
           "conversions": 6
@@ -38596,7 +38592,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 279,
+          "impressions": 280,
           "cost": 55.98,
           "clicks": 27,
           "conversions": 9
@@ -39385,8 +39381,8 @@
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
           "impressions": 5324,
-          "cost": 222.37,
-          "clicks": 255,
+          "cost": 221.38,
+          "clicks": 254,
           "conversions": 6
         },
         {
@@ -39766,7 +39762,7 @@
           "impressions": 25,
           "cost": 22.99,
           "clicks": 6,
-          "conversions": 2
+          "conversions": 3
         },
         {
           "keyword": "\"valuación comercial de activos\"",
@@ -41912,7 +41908,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "status": "Apto",
-          "impressions": 952,
+          "impressions": 965,
           "cost": 209.81,
           "clicks": 70,
           "conversions": 5,
@@ -42886,7 +42882,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "Apto",
-          "impressions": 140,
+          "impressions": 143,
           "cost": 47.58,
           "clicks": 8,
           "conversions": 0
@@ -42897,7 +42893,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "Apto",
-          "impressions": 54,
+          "impressions": 65,
           "cost": 70.19,
           "clicks": 7,
           "conversions": 0
@@ -43208,7 +43204,7 @@
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "UNKNOWN",
           "reasons": "AD_GROUP_CRITERION_LOW_QUALITY",
-          "impressions": 201,
+          "impressions": 206,
           "cost": 139.49,
           "clicks": 19,
           "conversions": 0,
@@ -43953,7 +43949,7 @@
   "drive": {
     "folderId": "1bhxYOpSsRq2l8W8BGu_fb99-Ur73DdCO",
     "discovery": "apps script",
-    "lastSync": "2026-11-28T23:26:20Z",
+    "lastSync": "2026-11-29T11:29:40Z",
     "files": [
       {
         "id": "17oCEc4yhZfWSY8y_km3IPYb0hmH2VKHBXOi60LvHd0w",
@@ -43998,12 +43994,12 @@
       {
         "id": "1CdpbN92kjkzNcxeI4XyHcY2vnmjpx7brbi1KRJVA_P0",
         "name": "Aquarius KW noviembre 2026",
-        "modifiedTime": "2026-11-28T23:11:38.802Z"
+        "modifiedTime": "2026-11-29T11:11:38.496Z"
       },
       {
         "id": "1jWXvL4r3UyYAk3g8kEd6N_0jTnL-fxnL7InNAPil0XI",
         "name": "Aquarius KW octubre 2026",
-        "modifiedTime": "2026-11-28T23:10:50.720Z"
+        "modifiedTime": "2026-11-29T11:10:54.178Z"
       },
       {
         "id": "1tJ7B5yQydbvGxOczu0XxnAoot8ew7_vZjFOJOU3cabw",
