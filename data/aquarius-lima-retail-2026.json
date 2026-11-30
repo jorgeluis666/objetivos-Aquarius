@@ -5518,21 +5518,21 @@
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
           "type": "Búsqueda",
-          "cost": 270.94,
-          "impressions": 9153,
-          "clicks": 452,
+          "cost": 272.83,
+          "impressions": 9155,
+          "clicks": 453,
           "cpc": 0.6,
-          "ctr": 0.049400000000000006,
+          "ctr": 0.0495,
           "conversions": 22.5,
-          "costPerConversion": 12.04,
+          "costPerConversion": 12.13,
           "status": "Habilitada",
           "dailyBudget": 36.9,
-          "costDelta": 2.0722304116112937,
-          "ctrDelta": -0.5810008481764206,
-          "clicksDelta": 18.652173913043477,
+          "costDelta": 2.0936614128586006,
+          "ctrDelta": -0.5801526717557252,
+          "clicksDelta": 18.695652173913043,
           "conversionsDelta": 2.4615384615384617,
-          "costPerConversionDelta": -0.11274871039056755,
-          "impressionsDelta": 45.93846153846154
+          "costPerConversionDelta": -0.1061164333087693,
+          "impressionsDelta": 45.94871794871795
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-DIGITALIZACIONDEDCOUMENTOS",
@@ -5556,78 +5556,78 @@
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "type": "Búsqueda",
-          "cost": 366.53,
-          "impressions": 5390,
-          "clicks": 527,
+          "cost": 369.42,
+          "impressions": 5416,
+          "clicks": 529,
           "cpc": 0.7,
-          "ctr": 0.0978,
+          "ctr": 0.0977,
           "conversions": 41.5,
-          "costPerConversion": 8.83,
+          "costPerConversion": 8.9,
           "status": "Habilitada",
           "dailyBudget": 29.23,
-          "costDelta": 0.7662393986121818,
-          "ctrDelta": -0.13527851458885953,
-          "clicksDelta": 4.5473684210526315,
+          "costDelta": 0.7801657671549731,
+          "ctrDelta": -0.13616268788682595,
+          "clicksDelta": 4.568421052631579,
           "conversionsDelta": 1.6774193548387095,
-          "costPerConversionDelta": -0.34055265123226286,
-          "impressionsDelta": 5.416666666666667
+          "costPerConversionDelta": -0.3353248693054518,
+          "impressionsDelta": 5.447619047619048
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
           "type": "Búsqueda",
-          "cost": 210.97,
-          "impressions": 3605,
-          "clicks": 266,
-          "cpc": 0.79,
-          "ctr": 0.0738,
+          "cost": 214.64,
+          "impressions": 3612,
+          "clicks": 267,
+          "cpc": 0.8,
+          "ctr": 0.0739,
           "conversions": 14,
-          "costPerConversion": 15.07,
+          "costPerConversion": 15.33,
           "status": "Habilitada",
           "dailyBudget": 30.67,
-          "costDelta": 2.7944244604316544,
-          "ctrDelta": -0.0966952264381884,
-          "clicksDelta": 7.0606060606060606,
+          "costDelta": 2.8604316546762587,
+          "ctrDelta": -0.09547123623011022,
+          "clicksDelta": 7.090909090909092,
           "conversionsDelta": 13.0,
-          "costPerConversionDelta": -0.728956834532374,
-          "impressionsDelta": 7.923267326732674
+          "costPerConversionDelta": -0.7242805755395684,
+          "impressionsDelta": 7.9405940594059405
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "type": "Búsqueda",
-          "cost": 350.8,
-          "impressions": 10922,
-          "clicks": 553,
-          "cpc": 0.63,
-          "ctr": 0.0506,
+          "cost": 359.5,
+          "impressions": 11079,
+          "clicks": 560,
+          "cpc": 0.64,
+          "ctr": 0.050499999999999996,
           "conversions": 18,
-          "costPerConversion": 19.49,
+          "costPerConversion": 19.97,
           "status": "Habilitada",
           "dailyBudget": 15.48,
-          "costDelta": 1.0959550696062617,
-          "ctrDelta": 0.21927710843373482,
-          "clicksDelta": 0.1425619834710743,
+          "costDelta": 1.147935711298321,
+          "ctrDelta": 0.21686746987951788,
+          "clicksDelta": 0.15702479338842967,
           "conversionsDelta": 0.8,
-          "costPerConversionDelta": 0.16427718040621264,
-          "impressionsDelta": -0.06240879045411618
+          "costPerConversionDelta": 0.19295101553166072,
+          "impressionsDelta": -0.048931238732938476
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "type": "Búsqueda",
-          "cost": 303.22,
-          "impressions": 1178,
-          "clicks": 103,
+          "cost": 308.72,
+          "impressions": 1215,
+          "clicks": 105,
           "cpc": 2.94,
-          "ctr": 0.0874,
+          "ctr": 0.0864,
           "conversions": 13,
-          "costPerConversion": 23.32,
+          "costPerConversion": 23.75,
           "status": "Habilitada",
           "dailyBudget": 8.09,
-          "costDelta": 0.15354180932815953,
-          "ctrDelta": -0.21754700089525503,
-          "clicksDelta": 0.27160493827160503,
+          "costDelta": 0.17446549494027241,
+          "ctrDelta": -0.22649955237242603,
+          "clicksDelta": 0.2962962962962963,
           "conversionsDelta": 0.625,
-          "costPerConversionDelta": -0.29032258064516125,
-          "impressionsDelta": 0.6248275862068966
+          "costPerConversionDelta": -0.2772367620206938,
+          "impressionsDelta": 0.6758620689655173
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_CL_SKAG-ACTIVOSFIJOS",
@@ -5708,21 +5708,21 @@
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "type": "Búsqueda",
-          "cost": 250.46,
-          "impressions": 1194,
-          "clicks": 86,
-          "cpc": 2.91,
-          "ctr": 0.07200000000000001,
+          "cost": 274.96,
+          "impressions": 1316,
+          "clicks": 91,
+          "cpc": 3.02,
+          "ctr": 0.0691,
           "conversions": 6,
-          "costPerConversion": 41.74,
+          "costPerConversion": 45.83,
           "status": "Habilitada",
           "dailyBudget": 33.03,
-          "costDelta": -0.509296447953606,
-          "ctrDelta": -0.16376306620209047,
-          "clicksDelta": -0.5678391959798995,
+          "costDelta": -0.4612958210066418,
+          "ctrDelta": -0.1974448315911731,
+          "clicksDelta": -0.542713567839196,
           "conversionsDelta": -0.7272727272727273,
-          "costPerConversionDelta": 0.7991379310344828,
-          "impressionsDelta": -0.4835640138408305
+          "costPerConversionDelta": 0.9754310344827586,
+          "impressionsDelta": -0.4307958477508651
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ALMACENAMIENTO",
@@ -5765,32 +5765,32 @@
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "type": "Búsqueda",
-          "cost": 310.02,
-          "impressions": 530,
-          "clicks": 41,
-          "cpc": 7.56,
-          "ctr": 0.0774,
+          "cost": 312.61,
+          "impressions": 531,
+          "clicks": 42,
+          "cpc": 7.44,
+          "ctr": 0.0791,
           "conversions": 0,
           "costPerConversion": 0,
           "status": "Habilitada",
           "dailyBudget": 3.23,
-          "costDelta": 0.23953460477389932,
-          "ctrDelta": 0.08100558659217882,
-          "clicksDelta": 0.6399999999999999,
+          "costDelta": 0.24989004837871343,
+          "ctrDelta": 0.10474860335195535,
+          "clicksDelta": 0.6799999999999999,
           "conversionsDelta": null,
           "costPerConversionDelta": null,
-          "impressionsDelta": 0.518624641833811
+          "impressionsDelta": 0.5214899713467049
         }
       ],
       "sourceFile": "Aquarius - Noviembre 2026",
       "driveFileId": "1kvfVAUFZok8QZIoJd4gKWj-F8OH7VVSHbmHWOZTTTls",
       "totals": {
-        "cost": 2274.47,
-        "impressions": 33820,
-        "clicks": 2219,
+        "cost": 2324.21,
+        "impressions": 34172,
+        "clicks": 2238,
         "conversions": 125.0,
-        "ctr": 0.065612063867534,
-        "costPerConversion": 18.2
+        "ctr": 0.06549221584923329,
+        "costPerConversion": 18.59
       },
       "period": {
         "start": "2026-11-01",
@@ -5821,10 +5821,10 @@
             "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
             "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
             "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
-            "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
             "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
-            "IDG_AQUARIUSCONSULTING_PE_SKAG-ALMACENAMIENTO",
-            "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES"
+            "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
+            "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
+            "IDG_AQUARIUSCONSULTING_PE_SKAG-ALMACENAMIENTO"
           ],
           "rows": [
             [
@@ -6062,10 +6062,10 @@
             [
               30,
               0,
+              2.89,
+              2,
               0,
-              0,
-              0,
-              0
+              26
             ],
             [
               1,
@@ -6302,10 +6302,10 @@
             [
               30,
               1,
+              8.7,
+              7,
               0,
-              0,
-              0,
-              0
+              157
             ],
             [
               1,
@@ -6542,10 +6542,10 @@
             [
               30,
               2,
-              3.87,
-              1,
+              6.46,
+              2,
               0,
-              3
+              4
             ],
             [
               1,
@@ -6782,10 +6782,10 @@
             [
               30,
               3,
+              5.497803,
+              2,
               0,
-              0,
-              0,
-              0
+              37
             ],
             [
               1,
@@ -6806,246 +6806,6 @@
             [
               3,
               4,
-              1.49,
-              1,
-              0,
-              5
-            ],
-            [
-              4,
-              4,
-              0,
-              0,
-              0,
-              6
-            ],
-            [
-              5,
-              4,
-              26.036002,
-              44,
-              2,
-              534
-            ],
-            [
-              6,
-              4,
-              18.52,
-              30,
-              2,
-              325
-            ],
-            [
-              7,
-              4,
-              18.976587,
-              42,
-              3,
-              639
-            ],
-            [
-              8,
-              4,
-              18.694372,
-              42,
-              3,
-              753
-            ],
-            [
-              9,
-              4,
-              20.989222,
-              45,
-              1,
-              743
-            ],
-            [
-              10,
-              4,
-              30.086143,
-              48,
-              5,
-              856
-            ],
-            [
-              11,
-              4,
-              23.38888,
-              27,
-              3,
-              901
-            ],
-            [
-              12,
-              4,
-              20.45,
-              16,
-              0,
-              289
-            ],
-            [
-              13,
-              4,
-              21.629493,
-              57,
-              0,
-              1653
-            ],
-            [
-              14,
-              4,
-              18.847513,
-              32,
-              0,
-              1290
-            ],
-            [
-              15,
-              4,
-              21.828483,
-              32,
-              1.5,
-              325
-            ],
-            [
-              16,
-              4,
-              23.138361,
-              31,
-              2,
-              731
-            ],
-            [
-              17,
-              4,
-              0.61,
-              1,
-              0,
-              7
-            ],
-            [
-              18,
-              4,
-              0,
-              0,
-              0,
-              15
-            ],
-            [
-              19,
-              4,
-              0,
-              0,
-              0,
-              17
-            ],
-            [
-              20,
-              4,
-              0.51,
-              1,
-              0,
-              11
-            ],
-            [
-              21,
-              4,
-              2.89,
-              1,
-              0,
-              5
-            ],
-            [
-              22,
-              4,
-              0,
-              0,
-              0,
-              3
-            ],
-            [
-              23,
-              4,
-              0,
-              0,
-              0,
-              11
-            ],
-            [
-              24,
-              4,
-              0,
-              0,
-              0,
-              7
-            ],
-            [
-              25,
-              4,
-              1.36,
-              1,
-              0,
-              10
-            ],
-            [
-              26,
-              4,
-              1.498348,
-              1,
-              0,
-              14
-            ],
-            [
-              27,
-              4,
-              0,
-              0,
-              0,
-              2
-            ],
-            [
-              28,
-              4,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              29,
-              4,
-              0,
-              0,
-              0,
-              1
-            ],
-            [
-              30,
-              4,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              1,
-              5,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              2,
-              5,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              3,
-              5,
               0,
               0,
               0,
@@ -7053,7 +6813,7 @@
             ],
             [
               4,
-              5,
+              4,
               0,
               0,
               0,
@@ -7061,7 +6821,7 @@
             ],
             [
               5,
-              5,
+              4,
               2.42,
               2,
               0,
@@ -7069,7 +6829,7 @@
             ],
             [
               6,
-              5,
+              4,
               4.57,
               1,
               0,
@@ -7077,7 +6837,7 @@
             ],
             [
               7,
-              5,
+              4,
               0,
               0,
               0,
@@ -7085,7 +6845,7 @@
             ],
             [
               8,
-              5,
+              4,
               6.63,
               2,
               0,
@@ -7093,7 +6853,7 @@
             ],
             [
               9,
-              5,
+              4,
               4.51,
               2,
               0,
@@ -7101,7 +6861,7 @@
             ],
             [
               10,
-              5,
+              4,
               2.26,
               2,
               1,
@@ -7109,7 +6869,7 @@
             ],
             [
               11,
-              5,
+              4,
               8.49,
               3,
               0,
@@ -7117,7 +6877,7 @@
             ],
             [
               12,
-              5,
+              4,
               3.97,
               1,
               0,
@@ -7125,7 +6885,7 @@
             ],
             [
               13,
-              5,
+              4,
               2.96,
               1,
               0,
@@ -7133,7 +6893,7 @@
             ],
             [
               14,
-              5,
+              4,
               4.2,
               1,
               0,
@@ -7141,7 +6901,7 @@
             ],
             [
               15,
-              5,
+              4,
               3.438615,
               3,
               0,
@@ -7149,7 +6909,7 @@
             ],
             [
               16,
-              5,
+              4,
               6.29,
               3,
               0,
@@ -7157,7 +6917,7 @@
             ],
             [
               17,
-              5,
+              4,
               2.74,
               2,
               0,
@@ -7165,7 +6925,7 @@
             ],
             [
               18,
-              5,
+              4,
               3.7,
               2,
               0,
@@ -7173,7 +6933,7 @@
             ],
             [
               19,
-              5,
+              4,
               2.648892,
               1,
               1,
@@ -7181,7 +6941,7 @@
             ],
             [
               20,
-              5,
+              4,
               3.2,
               2,
               0,
@@ -7189,7 +6949,7 @@
             ],
             [
               21,
-              5,
+              4,
               0.01,
               1,
               0,
@@ -7197,7 +6957,7 @@
             ],
             [
               22,
-              5,
+              4,
               0,
               0,
               0,
@@ -7205,7 +6965,7 @@
             ],
             [
               23,
-              5,
+              4,
               6.777404,
               4,
               1,
@@ -7213,7 +6973,7 @@
             ],
             [
               24,
-              5,
+              4,
               18.22,
               6,
               0,
@@ -7221,7 +6981,7 @@
             ],
             [
               25,
-              5,
+              4,
               43.906288,
               13,
               0,
@@ -7229,7 +6989,7 @@
             ],
             [
               26,
-              5,
+              4,
               43.246256,
               11,
               1,
@@ -7237,7 +6997,7 @@
             ],
             [
               27,
-              5,
+              4,
               33.14,
               9,
               1,
@@ -7245,7 +7005,7 @@
             ],
             [
               28,
-              5,
+              4,
               15.09,
               3,
               1,
@@ -7253,7 +7013,7 @@
             ],
             [
               29,
-              5,
+              4,
               28.04498,
               11,
               0,
@@ -7261,6 +7021,14 @@
             ],
             [
               30,
+              4,
+              24.5,
+              5,
+              0,
+              122
+            ],
+            [
+              1,
               5,
               0,
               0,
@@ -7268,224 +7036,216 @@
               0
             ],
             [
-              1,
-              6,
-              1.24,
-              1,
-              0,
-              2
-            ],
-            [
               2,
-              6,
-              13.26,
               5,
               0,
-              57
+              0,
+              0,
+              0
             ],
             [
               3,
-              6,
-              17.46,
-              7,
+              5,
+              1.49,
+              1,
               0,
-              63
+              5
             ],
             [
               4,
-              6,
-              28.78744,
-              11,
-              3,
-              56
+              5,
+              0,
+              0,
+              0,
+              6
             ],
             [
               5,
+              5,
+              26.036002,
+              44,
+              2,
+              534
+            ],
+            [
               6,
-              8.63,
+              5,
+              18.52,
+              30,
+              2,
+              325
+            ],
+            [
+              7,
+              5,
+              18.976587,
+              42,
               3,
+              639
+            ],
+            [
+              8,
+              5,
+              18.694372,
+              42,
+              3,
+              753
+            ],
+            [
+              9,
+              5,
+              20.989222,
+              45,
+              1,
+              743
+            ],
+            [
+              10,
+              5,
+              30.086143,
+              48,
+              5,
+              856
+            ],
+            [
+              11,
+              5,
+              23.38888,
+              27,
+              3,
+              901
+            ],
+            [
+              12,
+              5,
+              20.45,
+              16,
+              0,
+              289
+            ],
+            [
+              13,
+              5,
+              21.629493,
+              57,
+              0,
+              1653
+            ],
+            [
+              14,
+              5,
+              18.847513,
+              32,
+              0,
+              1290
+            ],
+            [
+              15,
+              5,
+              21.828483,
+              32,
+              1.5,
+              325
+            ],
+            [
+              16,
+              5,
+              23.138361,
+              31,
+              2,
+              731
+            ],
+            [
+              17,
+              5,
+              0.61,
+              1,
+              0,
+              7
+            ],
+            [
+              18,
+              5,
+              0,
+              0,
               0,
               15
             ],
             [
-              6,
-              6,
-              13.97,
-              7,
-              0,
-              50
-            ],
-            [
-              7,
-              6,
-              1.78,
-              1,
-              1,
-              9
-            ],
-            [
-              8,
-              6,
-              0,
-              0,
-              0,
-              8
-            ],
-            [
-              9,
-              6,
-              4.31,
-              2,
-              0,
-              19
-            ],
-            [
-              10,
-              6,
-              15.207914,
-              25,
-              1,
-              274
-            ],
-            [
-              11,
-              6,
-              11.805,
-              16,
-              1,
-              123
-            ],
-            [
-              12,
-              6,
-              15.781688,
-              23,
-              0,
-              197
-            ],
-            [
-              13,
-              6,
-              17.045274,
-              17,
-              1,
-              188
-            ],
-            [
-              14,
-              6,
-              7.387863,
-              18,
-              1,
-              196
-            ],
-            [
-              15,
-              6,
-              7.803831,
-              21,
-              0,
-              112
-            ],
-            [
-              16,
-              6,
-              7.523651,
-              11,
-              0,
-              175
-            ],
-            [
-              17,
-              6,
-              3.14,
-              3,
-              0,
-              43
-            ],
-            [
-              18,
-              6,
-              4.834415,
-              3,
-              0,
-              54
-            ],
-            [
               19,
-              6,
-              4.071809,
-              2,
+              5,
               0,
-              51
+              0,
+              0,
+              17
             ],
             [
               20,
-              6,
-              12.938281,
-              7,
+              5,
+              0.51,
+              1,
               0,
-              58
+              11
             ],
             [
               21,
-              6,
-              1.75,
+              5,
+              2.89,
               1,
-              1,
-              12
+              0,
+              5
             ],
             [
               22,
-              6,
-              0.730632,
-              1,
+              5,
               0,
-              9
+              0,
+              0,
+              3
             ],
             [
               23,
-              6,
-              2.59,
-              1,
+              5,
               0,
-              36
+              0,
+              0,
+              11
             ],
             [
               24,
-              6,
-              9.481684,
               5,
-              1,
-              41
+              0,
+              0,
+              0,
+              7
             ],
             [
               25,
-              6,
+              5,
+              1.36,
+              1,
               0,
-              0,
-              0,
-              0
+              10
             ],
             [
               26,
-              6,
+              5,
+              1.498348,
+              1,
               0,
-              0,
-              0,
-              0
+              14
             ],
             [
               27,
-              6,
+              5,
               0,
               0,
               0,
-              0
+              2
             ],
             [
               28,
-              6,
+              5,
               0,
               0,
               0,
@@ -7493,23 +7253,23 @@
             ],
             [
               29,
-              6,
+              5,
               0,
               0,
               0,
-              0
+              1
             ],
             [
               30,
-              6,
+              5,
+              1.89,
+              1,
               0,
-              0,
-              0,
-              0
+              2
             ],
             [
               1,
-              7,
+              6,
               0,
               0,
               0,
@@ -7517,7 +7277,7 @@
             ],
             [
               2,
-              7,
+              6,
               0,
               0,
               0,
@@ -7525,7 +7285,7 @@
             ],
             [
               3,
-              7,
+              6,
               10.398233,
               5,
               0,
@@ -7533,7 +7293,7 @@
             ],
             [
               4,
-              7,
+              6,
               3.29,
               2,
               1,
@@ -7541,7 +7301,7 @@
             ],
             [
               5,
-              7,
+              6,
               0.948121,
               1,
               0,
@@ -7549,7 +7309,7 @@
             ],
             [
               6,
-              7,
+              6,
               2.26,
               2,
               0,
@@ -7557,7 +7317,7 @@
             ],
             [
               7,
-              7,
+              6,
               0,
               0,
               0,
@@ -7565,7 +7325,7 @@
             ],
             [
               8,
-              7,
+              6,
               0,
               0,
               0,
@@ -7573,7 +7333,7 @@
             ],
             [
               9,
-              7,
+              6,
               5.294088,
               2,
               0,
@@ -7581,7 +7341,7 @@
             ],
             [
               10,
-              7,
+              6,
               18.915481,
               40,
               0,
@@ -7589,7 +7349,7 @@
             ],
             [
               11,
-              7,
+              6,
               21.165378,
               31,
               4,
@@ -7597,7 +7357,7 @@
             ],
             [
               12,
-              7,
+              6,
               19.457325,
               36,
               0,
@@ -7605,7 +7365,7 @@
             ],
             [
               13,
-              7,
+              6,
               19.379116,
               31,
               2,
@@ -7613,7 +7373,7 @@
             ],
             [
               14,
-              7,
+              6,
               21.311731,
               33,
               1,
@@ -7621,7 +7381,7 @@
             ],
             [
               15,
-              7,
+              6,
               17.208922,
               28,
               1,
@@ -7629,7 +7389,7 @@
             ],
             [
               16,
-              7,
+              6,
               20.975,
               29,
               2,
@@ -7637,7 +7397,7 @@
             ],
             [
               17,
-              7,
+              6,
               0.46,
               1,
               0,
@@ -7645,7 +7405,7 @@
             ],
             [
               18,
-              7,
+              6,
               3.75,
               3,
               0,
@@ -7653,7 +7413,7 @@
             ],
             [
               19,
-              7,
+              6,
               6.45,
               4,
               1,
@@ -7661,7 +7421,7 @@
             ],
             [
               20,
-              7,
+              6,
               4.08,
               2,
               0,
@@ -7669,7 +7429,7 @@
             ],
             [
               21,
-              7,
+              6,
               1.13,
               1,
               0,
@@ -7677,7 +7437,7 @@
             ],
             [
               22,
-              7,
+              6,
               2.59,
               1,
               0,
@@ -7685,7 +7445,7 @@
             ],
             [
               23,
-              7,
+              6,
               2.91,
               1,
               1,
@@ -7693,7 +7453,7 @@
             ],
             [
               24,
-              7,
+              6,
               8.485454,
               2,
               1,
@@ -7701,7 +7461,7 @@
             ],
             [
               25,
-              7,
+              6,
               11.588776,
               6,
               0,
@@ -7709,7 +7469,7 @@
             ],
             [
               26,
-              7,
+              6,
               4.97,
               4,
               0,
@@ -7717,7 +7477,7 @@
             ],
             [
               27,
-              7,
+              6,
               0,
               0,
               0,
@@ -7725,7 +7485,7 @@
             ],
             [
               28,
-              7,
+              6,
               0,
               0,
               0,
@@ -7733,11 +7493,251 @@
             ],
             [
               29,
-              7,
+              6,
               3.95,
               1,
               0,
               4
+            ],
+            [
+              30,
+              6,
+              3.67,
+              1,
+              0,
+              7
+            ],
+            [
+              1,
+              7,
+              1.24,
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              7,
+              13.26,
+              5,
+              0,
+              57
+            ],
+            [
+              3,
+              7,
+              17.46,
+              7,
+              0,
+              63
+            ],
+            [
+              4,
+              7,
+              28.78744,
+              11,
+              3,
+              56
+            ],
+            [
+              5,
+              7,
+              8.63,
+              3,
+              0,
+              15
+            ],
+            [
+              6,
+              7,
+              13.97,
+              7,
+              0,
+              50
+            ],
+            [
+              7,
+              7,
+              1.78,
+              1,
+              1,
+              9
+            ],
+            [
+              8,
+              7,
+              0,
+              0,
+              0,
+              8
+            ],
+            [
+              9,
+              7,
+              4.31,
+              2,
+              0,
+              19
+            ],
+            [
+              10,
+              7,
+              15.207914,
+              25,
+              1,
+              274
+            ],
+            [
+              11,
+              7,
+              11.805,
+              16,
+              1,
+              123
+            ],
+            [
+              12,
+              7,
+              15.781688,
+              23,
+              0,
+              197
+            ],
+            [
+              13,
+              7,
+              17.045274,
+              17,
+              1,
+              188
+            ],
+            [
+              14,
+              7,
+              7.387863,
+              18,
+              1,
+              196
+            ],
+            [
+              15,
+              7,
+              7.803831,
+              21,
+              0,
+              112
+            ],
+            [
+              16,
+              7,
+              7.523651,
+              11,
+              0,
+              175
+            ],
+            [
+              17,
+              7,
+              3.14,
+              3,
+              0,
+              43
+            ],
+            [
+              18,
+              7,
+              4.834415,
+              3,
+              0,
+              54
+            ],
+            [
+              19,
+              7,
+              4.071809,
+              2,
+              0,
+              51
+            ],
+            [
+              20,
+              7,
+              12.938281,
+              7,
+              0,
+              58
+            ],
+            [
+              21,
+              7,
+              1.75,
+              1,
+              1,
+              12
+            ],
+            [
+              22,
+              7,
+              0.730632,
+              1,
+              0,
+              9
+            ],
+            [
+              23,
+              7,
+              2.59,
+              1,
+              0,
+              36
+            ],
+            [
+              24,
+              7,
+              9.481684,
+              5,
+              1,
+              41
+            ],
+            [
+              25,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              26,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              28,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              29,
+              7,
+              0,
+              0,
+              0,
+              0
             ],
             [
               30,
@@ -8087,21 +8087,21 @@
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
       "type": "Búsqueda",
-      "cost": 270.94,
-      "impressions": 9153,
-      "clicks": 452,
+      "cost": 272.83,
+      "impressions": 9155,
+      "clicks": 453,
       "cpc": 0.6,
-      "ctr": 0.049400000000000006,
+      "ctr": 0.0495,
       "conversions": 22.5,
-      "costPerConversion": 12.04,
+      "costPerConversion": 12.13,
       "status": "Habilitada",
       "dailyBudget": 36.9,
-      "costDelta": 2.0722304116112937,
-      "ctrDelta": -0.5810008481764206,
-      "clicksDelta": 18.652173913043477,
+      "costDelta": 2.0936614128586006,
+      "ctrDelta": -0.5801526717557252,
+      "clicksDelta": 18.695652173913043,
       "conversionsDelta": 2.4615384615384617,
-      "costPerConversionDelta": -0.11274871039056755,
-      "impressionsDelta": 45.93846153846154
+      "costPerConversionDelta": -0.1061164333087693,
+      "impressionsDelta": 45.94871794871795
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-DIGITALIZACIONDEDCOUMENTOS",
@@ -8125,78 +8125,78 @@
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
       "type": "Búsqueda",
-      "cost": 366.53,
-      "impressions": 5390,
-      "clicks": 527,
+      "cost": 369.42,
+      "impressions": 5416,
+      "clicks": 529,
       "cpc": 0.7,
-      "ctr": 0.0978,
+      "ctr": 0.0977,
       "conversions": 41.5,
-      "costPerConversion": 8.83,
+      "costPerConversion": 8.9,
       "status": "Habilitada",
       "dailyBudget": 29.23,
-      "costDelta": 0.7662393986121818,
-      "ctrDelta": -0.13527851458885953,
-      "clicksDelta": 4.5473684210526315,
+      "costDelta": 0.7801657671549731,
+      "ctrDelta": -0.13616268788682595,
+      "clicksDelta": 4.568421052631579,
       "conversionsDelta": 1.6774193548387095,
-      "costPerConversionDelta": -0.34055265123226286,
-      "impressionsDelta": 5.416666666666667
+      "costPerConversionDelta": -0.3353248693054518,
+      "impressionsDelta": 5.447619047619048
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
       "type": "Búsqueda",
-      "cost": 210.97,
-      "impressions": 3605,
-      "clicks": 266,
-      "cpc": 0.79,
-      "ctr": 0.0738,
+      "cost": 214.64,
+      "impressions": 3612,
+      "clicks": 267,
+      "cpc": 0.8,
+      "ctr": 0.0739,
       "conversions": 14,
-      "costPerConversion": 15.07,
+      "costPerConversion": 15.33,
       "status": "Habilitada",
       "dailyBudget": 30.67,
-      "costDelta": 2.7944244604316544,
-      "ctrDelta": -0.0966952264381884,
-      "clicksDelta": 7.0606060606060606,
+      "costDelta": 2.8604316546762587,
+      "ctrDelta": -0.09547123623011022,
+      "clicksDelta": 7.090909090909092,
       "conversionsDelta": 13.0,
-      "costPerConversionDelta": -0.728956834532374,
-      "impressionsDelta": 7.923267326732674
+      "costPerConversionDelta": -0.7242805755395684,
+      "impressionsDelta": 7.9405940594059405
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
       "type": "Búsqueda",
-      "cost": 350.8,
-      "impressions": 10922,
-      "clicks": 553,
-      "cpc": 0.63,
-      "ctr": 0.0506,
+      "cost": 359.5,
+      "impressions": 11079,
+      "clicks": 560,
+      "cpc": 0.64,
+      "ctr": 0.050499999999999996,
       "conversions": 18,
-      "costPerConversion": 19.49,
+      "costPerConversion": 19.97,
       "status": "Habilitada",
       "dailyBudget": 15.48,
-      "costDelta": 1.0959550696062617,
-      "ctrDelta": 0.21927710843373482,
-      "clicksDelta": 0.1425619834710743,
+      "costDelta": 1.147935711298321,
+      "ctrDelta": 0.21686746987951788,
+      "clicksDelta": 0.15702479338842967,
       "conversionsDelta": 0.8,
-      "costPerConversionDelta": 0.16427718040621264,
-      "impressionsDelta": -0.06240879045411618
+      "costPerConversionDelta": 0.19295101553166072,
+      "impressionsDelta": -0.048931238732938476
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
       "type": "Búsqueda",
-      "cost": 303.22,
-      "impressions": 1178,
-      "clicks": 103,
+      "cost": 308.72,
+      "impressions": 1215,
+      "clicks": 105,
       "cpc": 2.94,
-      "ctr": 0.0874,
+      "ctr": 0.0864,
       "conversions": 13,
-      "costPerConversion": 23.32,
+      "costPerConversion": 23.75,
       "status": "Habilitada",
       "dailyBudget": 8.09,
-      "costDelta": 0.15354180932815953,
-      "ctrDelta": -0.21754700089525503,
-      "clicksDelta": 0.27160493827160503,
+      "costDelta": 0.17446549494027241,
+      "ctrDelta": -0.22649955237242603,
+      "clicksDelta": 0.2962962962962963,
       "conversionsDelta": 0.625,
-      "costPerConversionDelta": -0.29032258064516125,
-      "impressionsDelta": 0.6248275862068966
+      "costPerConversionDelta": -0.2772367620206938,
+      "impressionsDelta": 0.6758620689655173
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_CL_SKAG-ACTIVOSFIJOS",
@@ -8277,21 +8277,21 @@
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
       "type": "Búsqueda",
-      "cost": 250.46,
-      "impressions": 1194,
-      "clicks": 86,
-      "cpc": 2.91,
-      "ctr": 0.07200000000000001,
+      "cost": 274.96,
+      "impressions": 1316,
+      "clicks": 91,
+      "cpc": 3.02,
+      "ctr": 0.0691,
       "conversions": 6,
-      "costPerConversion": 41.74,
+      "costPerConversion": 45.83,
       "status": "Habilitada",
       "dailyBudget": 33.03,
-      "costDelta": -0.509296447953606,
-      "ctrDelta": -0.16376306620209047,
-      "clicksDelta": -0.5678391959798995,
+      "costDelta": -0.4612958210066418,
+      "ctrDelta": -0.1974448315911731,
+      "clicksDelta": -0.542713567839196,
       "conversionsDelta": -0.7272727272727273,
-      "costPerConversionDelta": 0.7991379310344828,
-      "impressionsDelta": -0.4835640138408305
+      "costPerConversionDelta": 0.9754310344827586,
+      "impressionsDelta": -0.4307958477508651
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ALMACENAMIENTO",
@@ -8334,42 +8334,42 @@
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
       "type": "Búsqueda",
-      "cost": 310.02,
-      "impressions": 530,
-      "clicks": 41,
-      "cpc": 7.56,
-      "ctr": 0.0774,
+      "cost": 312.61,
+      "impressions": 531,
+      "clicks": 42,
+      "cpc": 7.44,
+      "ctr": 0.0791,
       "conversions": 0,
       "costPerConversion": 0,
       "status": "Habilitada",
       "dailyBudget": 3.23,
-      "costDelta": 0.23953460477389932,
-      "ctrDelta": 0.08100558659217882,
-      "clicksDelta": 0.6399999999999999,
+      "costDelta": 0.24989004837871343,
+      "ctrDelta": 0.10474860335195535,
+      "clicksDelta": 0.6799999999999999,
       "conversionsDelta": null,
       "costPerConversionDelta": null,
-      "impressionsDelta": 0.518624641833811
+      "impressionsDelta": 0.5214899713467049
     }
   ],
   "drive": {
     "folderId": "1MBCTlit_mxS6wOXyGsXZL3HcS5SPTEIk",
     "discovery": "apps script",
-    "lastSync": "2026-11-30T11:29:32Z",
+    "lastSync": "2026-11-30T18:25:21Z",
     "files": [
       {
         "id": "1bw2qbKbwUAiPYgubFqHyu-pCs8ocBkpod5w8a-tOxeY",
         "name": "Aquarius diario - Noviembre 2026",
-        "modifiedTime": "2026-11-30T11:20:12.156Z"
+        "modifiedTime": "2026-11-30T18:20:12.620Z"
       },
       {
         "id": "1kvfVAUFZok8QZIoJd4gKWj-F8OH7VVSHbmHWOZTTTls",
         "name": "Aquarius - Noviembre 2026",
-        "modifiedTime": "2026-11-30T11:10:08.225Z"
+        "modifiedTime": "2026-11-30T18:10:26.192Z"
       },
       {
         "id": "1k1IzR19ez6ROh4S5FCIX1Lj8vgYl1iIec1YbHqBQMjg",
         "name": "Aquarius - Octubre 2026",
-        "modifiedTime": "2026-11-30T11:09:24.743Z"
+        "modifiedTime": "2026-11-30T18:09:42.255Z"
       },
       {
         "id": "1rfM0tWPenL751aA7XpeOYv-QthwNEEH-kPRxtK4HHmE",
