@@ -8086,21 +8086,21 @@
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
           "type": "Búsqueda",
-          "cost": 0,
-          "impressions": 2,
-          "clicks": 0,
-          "cpc": 0,
-          "ctr": 0.0,
+          "cost": 8.42,
+          "impressions": 8,
+          "clicks": 2,
+          "cpc": 4.21,
+          "ctr": 0.25,
           "conversions": 0,
           "costPerConversion": 0,
           "status": "Habilitada",
           "dailyBudget": 36.9,
-          "costDelta": -1.0,
-          "ctrDelta": -1.0,
-          "clicksDelta": -1.0,
+          "costDelta": -0.9691382912436316,
+          "ctrDelta": 4.06072874493927,
+          "clicksDelta": -0.9955849889624724,
           "conversionsDelta": -1.0,
           "costPerConversionDelta": -1.0,
-          "impressionsDelta": -0.9997817308741679
+          "impressionsDelta": -0.9991269234966714
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-DIGITALIZACIONDEDCOUMENTOS",
@@ -8124,59 +8124,59 @@
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "type": "Búsqueda",
-          "cost": 5.4,
-          "impressions": 39,
-          "clicks": 2,
-          "cpc": 2.7,
-          "ctr": 0.0513,
-          "conversions": 0,
-          "costPerConversion": 0,
+          "cost": 13.66,
+          "impressions": 96,
+          "clicks": 6,
+          "cpc": 2.28,
+          "ctr": 0.0625,
+          "conversions": 1,
+          "costPerConversion": 13.66,
           "status": "Habilitada",
           "dailyBudget": 29.23,
-          "costDelta": -0.98566955044849,
-          "ctrDelta": -0.4749232343909928,
-          "clicksDelta": -0.9962616822429906,
-          "conversionsDelta": -1.0,
-          "costPerConversionDelta": -1.0,
-          "impressionsDelta": -0.992879313492788
+          "costDelta": -0.9637492702085877,
+          "ctrDelta": -0.3602865916069601,
+          "clicksDelta": -0.9887850467289719,
+          "conversionsDelta": -0.9764705882352941,
+          "costPerConversionDelta": 0.5400225479143181,
+          "impressionsDelta": -0.9824721562899398
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
           "type": "Búsqueda",
-          "cost": 5.66,
-          "impressions": 13,
-          "clicks": 3,
-          "cpc": 1.89,
-          "ctr": 0.23079999999999998,
+          "cost": 7.74,
+          "impressions": 27,
+          "clicks": 4,
+          "cpc": 1.93,
+          "ctr": 0.1481,
           "conversions": 0,
           "costPerConversion": 0,
           "status": "Habilitada",
           "dailyBudget": 30.67,
-          "costDelta": -0.9736302646291465,
-          "ctrDelta": 2.135869565217391,
-          "clicksDelta": -0.9887640449438202,
+          "costDelta": -0.9639396198285501,
+          "ctrDelta": 1.0122282608695654,
+          "clicksDelta": -0.9850187265917603,
           "conversionsDelta": -1.0,
           "costPerConversionDelta": -1.0,
-          "impressionsDelta": -0.9964177459355195
+          "impressionsDelta": -0.9925599338660788
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "type": "Búsqueda",
-          "cost": 10.17,
-          "impressions": 421,
-          "clicks": 8,
-          "cpc": 1.27,
-          "ctr": 0.019,
-          "conversions": 0,
-          "costPerConversion": 0,
+          "cost": 14.82,
+          "impressions": 525,
+          "clicks": 12,
+          "cpc": 1.24,
+          "ctr": 0.0229,
+          "conversions": 1,
+          "costPerConversion": 14.82,
           "status": "Habilitada",
           "dailyBudget": 15.48,
-          "costDelta": -0.9720773159079678,
-          "ctrDelta": -0.623015873015873,
-          "clicksDelta": -0.9858156028368794,
-          "conversionsDelta": -1.0,
-          "costPerConversionDelta": -1.0,
-          "impressionsDelta": -0.9623838456040028
+          "costDelta": -0.9593103069573334,
+          "ctrDelta": -0.5456349206349207,
+          "clicksDelta": -0.9787234042553191,
+          "conversionsDelta": -0.9444444444444444,
+          "costPerConversionDelta": -0.2674246169055857,
+          "impressionsDelta": -0.9530914939242316
         },
         {
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
@@ -8353,12 +8353,12 @@
       "sourceFile": "Aquarius - Diciembre 2026",
       "driveFileId": "1XC1h1GMrZ3jncC6jX8ZDzuulpzxNgkInHxFy2l_jX4U",
       "totals": {
-        "cost": 21.23,
-        "impressions": 475,
-        "clicks": 13,
-        "conversions": 0,
-        "ctr": 0.02736842105263158,
-        "costPerConversion": null
+        "cost": 44.64,
+        "impressions": 656,
+        "clicks": 24,
+        "conversions": 2,
+        "ctr": 0.036585365853658534,
+        "costPerConversion": 22.32
       },
       "period": {
         "start": "2026-12-01",
@@ -8386,42 +8386,42 @@
           ],
           "campaigns": [
             "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
-            "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
             "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
-            "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS"
+            "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
+            "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES"
           ],
           "rows": [
             [
               1,
               0,
-              10.17,
-              8,
-              0,
-              421
+              14.82,
+              12,
+              1,
+              525
             ],
             [
               1,
               1,
-              5.66,
-              3,
-              0,
-              13
+              13.66131,
+              6,
+              1,
+              96
             ],
             [
               1,
               2,
-              5.40131,
+              8.42,
               2,
               0,
-              39
+              8
             ],
             [
               1,
               3,
+              7.735515,
+              4,
               0,
-              0,
-              0,
-              2
+              27
             ]
           ]
         },
@@ -8763,21 +8763,21 @@
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
       "type": "Búsqueda",
-      "cost": 0,
-      "impressions": 2,
-      "clicks": 0,
-      "cpc": 0,
-      "ctr": 0.0,
+      "cost": 8.42,
+      "impressions": 8,
+      "clicks": 2,
+      "cpc": 4.21,
+      "ctr": 0.25,
       "conversions": 0,
       "costPerConversion": 0,
       "status": "Habilitada",
       "dailyBudget": 36.9,
-      "costDelta": -1.0,
-      "ctrDelta": -1.0,
-      "clicksDelta": -1.0,
+      "costDelta": -0.9691382912436316,
+      "ctrDelta": 4.06072874493927,
+      "clicksDelta": -0.9955849889624724,
       "conversionsDelta": -1.0,
       "costPerConversionDelta": -1.0,
-      "impressionsDelta": -0.9997817308741679
+      "impressionsDelta": -0.9991269234966714
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-DIGITALIZACIONDEDCOUMENTOS",
@@ -8801,59 +8801,59 @@
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
       "type": "Búsqueda",
-      "cost": 5.4,
-      "impressions": 39,
-      "clicks": 2,
-      "cpc": 2.7,
-      "ctr": 0.0513,
-      "conversions": 0,
-      "costPerConversion": 0,
+      "cost": 13.66,
+      "impressions": 96,
+      "clicks": 6,
+      "cpc": 2.28,
+      "ctr": 0.0625,
+      "conversions": 1,
+      "costPerConversion": 13.66,
       "status": "Habilitada",
       "dailyBudget": 29.23,
-      "costDelta": -0.98566955044849,
-      "ctrDelta": -0.4749232343909928,
-      "clicksDelta": -0.9962616822429906,
-      "conversionsDelta": -1.0,
-      "costPerConversionDelta": -1.0,
-      "impressionsDelta": -0.992879313492788
+      "costDelta": -0.9637492702085877,
+      "ctrDelta": -0.3602865916069601,
+      "clicksDelta": -0.9887850467289719,
+      "conversionsDelta": -0.9764705882352941,
+      "costPerConversionDelta": 0.5400225479143181,
+      "impressionsDelta": -0.9824721562899398
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
       "type": "Búsqueda",
-      "cost": 5.66,
-      "impressions": 13,
-      "clicks": 3,
-      "cpc": 1.89,
-      "ctr": 0.23079999999999998,
+      "cost": 7.74,
+      "impressions": 27,
+      "clicks": 4,
+      "cpc": 1.93,
+      "ctr": 0.1481,
       "conversions": 0,
       "costPerConversion": 0,
       "status": "Habilitada",
       "dailyBudget": 30.67,
-      "costDelta": -0.9736302646291465,
-      "ctrDelta": 2.135869565217391,
-      "clicksDelta": -0.9887640449438202,
+      "costDelta": -0.9639396198285501,
+      "ctrDelta": 1.0122282608695654,
+      "clicksDelta": -0.9850187265917603,
       "conversionsDelta": -1.0,
       "costPerConversionDelta": -1.0,
-      "impressionsDelta": -0.9964177459355195
+      "impressionsDelta": -0.9925599338660788
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
       "type": "Búsqueda",
-      "cost": 10.17,
-      "impressions": 421,
-      "clicks": 8,
-      "cpc": 1.27,
-      "ctr": 0.019,
-      "conversions": 0,
-      "costPerConversion": 0,
+      "cost": 14.82,
+      "impressions": 525,
+      "clicks": 12,
+      "cpc": 1.24,
+      "ctr": 0.0229,
+      "conversions": 1,
+      "costPerConversion": 14.82,
       "status": "Habilitada",
       "dailyBudget": 15.48,
-      "costDelta": -0.9720773159079678,
-      "ctrDelta": -0.623015873015873,
-      "clicksDelta": -0.9858156028368794,
-      "conversionsDelta": -1.0,
-      "costPerConversionDelta": -1.0,
-      "impressionsDelta": -0.9623838456040028
+      "costDelta": -0.9593103069573334,
+      "ctrDelta": -0.5456349206349207,
+      "clicksDelta": -0.9787234042553191,
+      "conversionsDelta": -0.9444444444444444,
+      "costPerConversionDelta": -0.2674246169055857,
+      "impressionsDelta": -0.9530914939242316
     },
     {
       "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
@@ -9030,27 +9030,27 @@
   "drive": {
     "folderId": "1MBCTlit_mxS6wOXyGsXZL3HcS5SPTEIk",
     "discovery": "apps script",
-    "lastSync": "2026-12-01T18:25:22Z",
+    "lastSync": "2026-12-01T23:26:11Z",
     "files": [
       {
         "id": "1x7SK7Pjf7d3qPzCKO81050RlXW_uXu1bzgdiwTfGh7s",
         "name": "Aquarius diario - Diciembre 2026",
-        "modifiedTime": "2026-12-01T18:20:31.395Z"
+        "modifiedTime": "2026-12-01T23:20:12.208Z"
+      },
+      {
+        "id": "1XC1h1GMrZ3jncC6jX8ZDzuulpzxNgkInHxFy2l_jX4U",
+        "name": "Aquarius - Diciembre 2026",
+        "modifiedTime": "2026-12-01T23:10:41.800Z"
+      },
+      {
+        "id": "1kvfVAUFZok8QZIoJd4gKWj-F8OH7VVSHbmHWOZTTTls",
+        "name": "Aquarius - Noviembre 2026",
+        "modifiedTime": "2026-12-01T23:09:58.041Z"
       },
       {
         "id": "1bw2qbKbwUAiPYgubFqHyu-pCs8ocBkpod5w8a-tOxeY",
         "name": "Aquarius diario - Noviembre 2026",
         "modifiedTime": "2026-12-01T18:20:12.330Z"
-      },
-      {
-        "id": "1XC1h1GMrZ3jncC6jX8ZDzuulpzxNgkInHxFy2l_jX4U",
-        "name": "Aquarius - Diciembre 2026",
-        "modifiedTime": "2026-12-01T18:10:22.388Z"
-      },
-      {
-        "id": "1kvfVAUFZok8QZIoJd4gKWj-F8OH7VVSHbmHWOZTTTls",
-        "name": "Aquarius - Noviembre 2026",
-        "modifiedTime": "2026-12-01T18:09:38.446Z"
       },
       {
         "id": "1k1IzR19ez6ROh4S5FCIX1Lj8vgYl1iIec1YbHqBQMjg",
