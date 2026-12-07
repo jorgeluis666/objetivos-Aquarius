@@ -43952,7 +43952,7 @@
       "driveFileId": "1JJQdks8OAPtCeWVyG0mAylAVoPq8gkXmGyyOPojrmuo",
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-06"
+        "end": "2026-12-07"
       },
       "keywords": [
         {
@@ -57257,7 +57257,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
           "status": "Apto",
-          "impressions": 43,
+          "impressions": 45,
           "cost": 21.26,
           "clicks": 5,
           "conversions": 3,
@@ -58251,9 +58251,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 93,
-          "cost": 23.26,
-          "clicks": 11,
+          "impressions": 96,
+          "cost": 26.53,
+          "clicks": 13,
           "conversions": 3
         },
         {
@@ -59041,9 +59041,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
-          "impressions": 1885,
-          "cost": 88.52,
-          "clicks": 73,
+          "impressions": 1899,
+          "cost": 90.26,
+          "clicks": 74,
           "conversions": 1
         },
         {
@@ -59063,9 +59063,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
-          "impressions": 36,
-          "cost": 2.12,
-          "clicks": 2,
+          "impressions": 37,
+          "cost": 3.79,
+          "clicks": 3,
           "conversions": 0
         },
         {
@@ -61568,9 +61568,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "status": "Apto",
-          "impressions": 382,
-          "cost": 111.2,
-          "clicks": 28,
+          "impressions": 392,
+          "cost": 113.69,
+          "clicks": 29,
           "conversions": 0,
           "qualityScore": 4
         },
@@ -61711,7 +61711,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-FOTOGRAMETRÍACONDRONES",
           "status": "Apto",
-          "impressions": 23,
+          "impressions": 25,
           "cost": 4.92,
           "clicks": 2,
           "conversions": 0,
@@ -62876,7 +62876,7 @@
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
           "status": "UNKNOWN",
           "reasons": "AD_GROUP_CRITERION_LOW_QUALITY",
-          "impressions": 2,
+          "impressions": 3,
           "cost": 0,
           "clicks": 0,
           "conversions": 0,
@@ -63608,7 +63608,7 @@
   "drive": {
     "folderId": "1bhxYOpSsRq2l8W8BGu_fb99-Ur73DdCO",
     "discovery": "apps script",
-    "lastSync": "2026-12-06T23:26:22Z",
+    "lastSync": "2026-12-07T11:29:45Z",
     "files": [
       {
         "id": "17oCEc4yhZfWSY8y_km3IPYb0hmH2VKHBXOi60LvHd0w",
@@ -63623,7 +63623,7 @@
       {
         "id": "1JJQdks8OAPtCeWVyG0mAylAVoPq8gkXmGyyOPojrmuo",
         "name": "Aquarius KW diciembre 2026",
-        "modifiedTime": "2026-12-06T23:12:22.561Z"
+        "modifiedTime": "2026-12-07T11:11:47.192Z"
       },
       {
         "id": "1LZ9RtgZ9O44VdQJ_5JSFGrco1zD8JM5WrhakJjZLlbQ",
@@ -63658,7 +63658,7 @@
       {
         "id": "1CdpbN92kjkzNcxeI4XyHcY2vnmjpx7brbi1KRJVA_P0",
         "name": "Aquarius KW noviembre 2026",
-        "modifiedTime": "2026-12-06T23:11:36.856Z"
+        "modifiedTime": "2026-12-07T11:11:02.692Z"
       },
       {
         "id": "1jWXvL4r3UyYAk3g8kEd6N_0jTnL-fxnL7InNAPil0XI",
