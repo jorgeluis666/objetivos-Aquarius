@@ -37625,8 +37625,7 @@
           "impressions": 35,
           "cost": 2.59,
           "clicks": 2,
-          "conversions": 1,
-          "qualityScore": 7
+          "conversions": 1
         },
         {
           "keyword": "\"control de activos fijos\"",
@@ -37648,8 +37647,7 @@
           "impressions": 0,
           "cost": 0,
           "clicks": 0,
-          "conversions": 0,
-          "qualityScore": 7
+          "conversions": 0
         },
         {
           "keyword": "Inventario de Activos",
@@ -41974,7 +41972,7 @@
           "cost": 0,
           "clicks": 0,
           "conversions": 0,
-          "qualityScore": 5
+          "qualityScore": 3
         },
         {
           "keyword": "Fotogrametría con drones",
@@ -43953,7 +43951,7 @@
       "driveFileId": "1JJQdks8OAPtCeWVyG0mAylAVoPq8gkXmGyyOPojrmuo",
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-07"
+        "end": "2026-12-08"
       },
       "keywords": [
         {
@@ -57285,8 +57283,7 @@
           "impressions": 14,
           "cost": 9.08,
           "clicks": 2,
-          "conversions": 1,
-          "qualityScore": 7
+          "conversions": 1
         },
         {
           "keyword": "\"control de activos fijos\"",
@@ -57308,8 +57305,7 @@
           "impressions": 0,
           "cost": 0,
           "clicks": 0,
-          "conversions": 0,
-          "qualityScore": 7
+          "conversions": 0
         },
         {
           "keyword": "Inventario de Activos",
@@ -58150,9 +58146,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
           "status": "Apto",
-          "impressions": 214,
-          "cost": 37.1,
-          "clicks": 17,
+          "impressions": 215,
+          "cost": 38.65,
+          "clicks": 18,
           "conversions": 2
         },
         {
@@ -58769,9 +58765,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
           "status": "Apto",
-          "impressions": 82,
-          "cost": 21.27,
-          "clicks": 12,
+          "impressions": 86,
+          "cost": 23.46,
+          "clicks": 13,
           "conversions": 1,
           "qualityScore": 7
         },
@@ -59042,9 +59038,9 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
-          "impressions": 2092,
-          "cost": 98.24,
-          "clicks": 80,
+          "impressions": 2095,
+          "cost": 99.5,
+          "clicks": 81,
           "conversions": 1
         },
         {
@@ -59064,7 +59060,7 @@
           "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
           "status": "Apto",
-          "impressions": 39,
+          "impressions": 40,
           "cost": 3.79,
           "clicks": 3,
           "conversions": 0
@@ -59642,8 +59638,8 @@
           "adGroup": "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
           "status": "Apto",
           "impressions": 91,
-          "cost": 24.49,
-          "clicks": 11,
+          "cost": 26.17,
+          "clicks": 12,
           "conversions": 1
         },
         {
@@ -61634,7 +61630,7 @@
           "cost": 0,
           "clicks": 0,
           "conversions": 0,
-          "qualityScore": 5
+          "qualityScore": 3
         },
         {
           "keyword": "Fotogrametría con drones",
@@ -63610,7 +63606,7 @@
   "drive": {
     "folderId": "1bhxYOpSsRq2l8W8BGu_fb99-Ur73DdCO",
     "discovery": "apps script",
-    "lastSync": "2026-12-07T23:26:24Z",
+    "lastSync": "2026-12-08T11:29:52Z",
     "files": [
       {
         "id": "17oCEc4yhZfWSY8y_km3IPYb0hmH2VKHBXOi60LvHd0w",
@@ -63625,7 +63621,7 @@
       {
         "id": "1JJQdks8OAPtCeWVyG0mAylAVoPq8gkXmGyyOPojrmuo",
         "name": "Aquarius KW diciembre 2026",
-        "modifiedTime": "2026-12-07T23:11:50.546Z"
+        "modifiedTime": "2026-12-08T11:11:51.241Z"
       },
       {
         "id": "1LZ9RtgZ9O44VdQJ_5JSFGrco1zD8JM5WrhakJjZLlbQ",
@@ -63660,7 +63656,7 @@
       {
         "id": "1CdpbN92kjkzNcxeI4XyHcY2vnmjpx7brbi1KRJVA_P0",
         "name": "Aquarius KW noviembre 2026",
-        "modifiedTime": "2026-12-07T23:11:04.159Z"
+        "modifiedTime": "2026-12-08T11:11:06.687Z"
       },
       {
         "id": "1jWXvL4r3UyYAk3g8kEd6N_0jTnL-fxnL7InNAPil0XI",
