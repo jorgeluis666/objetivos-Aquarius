@@ -25865,19 +25865,6 @@
             "dailyBudget": 8.09
           },
           {
-            "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
-            "type": "Búsqueda",
-            "cost": 30.34,
-            "impressions": 58,
-            "clicks": 7,
-            "cpc": 4.3342857142857145,
-            "ctr": 0.1206896551724138,
-            "conversions": 4,
-            "costPerConversion": 7.585,
-            "status": "Habilitada",
-            "dailyBudget": 36.9
-          },
-          {
             "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
             "type": "Búsqueda",
             "cost": 18.809925,
@@ -25902,6 +25889,19 @@
             "costPerConversion": null,
             "status": "Habilitada",
             "dailyBudget": 3.23
+          },
+          {
+            "campaign": "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
+            "type": "Búsqueda",
+            "cost": 30.34,
+            "impressions": 58,
+            "clicks": 7,
+            "cpc": 4.3342857142857145,
+            "ctr": 0.1206896551724138,
+            "conversions": 4,
+            "costPerConversion": 7.585,
+            "status": "Habilitada",
+            "dailyBudget": 36.9
           }
         ],
         "sourceFile": "Aquarius diario - Diciembre 2026",
@@ -25943,9 +25943,9 @@
               "IDG_AQUARIUSCONSULTING_PE_SKAG-PRODUCTOSTI",
               "IDG_AQUARIUSCONSULTING_PE_SKAG-GESTIONLOGISTICA",
               "IDG_AQUARIUSCONSULTING_PE_SKAG-VALUACIONESCOMERCIALES",
-              "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS",
               "IDG_AQUARIUSCONSULTING_PE_SKAG-OUTSOURCINGDEALMACENES",
-              "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS"
+              "IDG_AQUARIUSCONSULTING_PE_SKAG-ESTUDIOTECNICODEMERMAS",
+              "IDG_AQUARIUSCONSULTING_PE_SKAG-ACTIVOSFIJOS"
             ],
             "rows": [
               [
@@ -26143,54 +26143,6 @@
               [
                 1,
                 4,
-                8.42,
-                2,
-                0,
-                8
-              ],
-              [
-                2,
-                4,
-                4.33,
-                1,
-                1,
-                18
-              ],
-              [
-                3,
-                4,
-                15.08,
-                3,
-                3,
-                17
-              ],
-              [
-                4,
-                4,
-                2.51,
-                1,
-                0,
-                8
-              ],
-              [
-                5,
-                4,
-                0,
-                0,
-                0,
-                5
-              ],
-              [
-                6,
-                4,
-                0,
-                0,
-                0,
-                2
-              ],
-              [
-                1,
-                5,
                 7.735515,
                 4,
                 0,
@@ -26198,7 +26150,7 @@
               ],
               [
                 2,
-                5,
+                4,
                 2.70441,
                 2,
                 0,
@@ -26206,7 +26158,7 @@
               ],
               [
                 3,
-                5,
+                4,
                 4.09,
                 2,
                 0,
@@ -26214,7 +26166,7 @@
               ],
               [
                 4,
-                5,
+                4,
                 4.28,
                 3,
                 1,
@@ -26222,7 +26174,7 @@
               ],
               [
                 5,
-                5,
+                4,
                 0,
                 0,
                 0,
@@ -26230,7 +26182,7 @@
               ],
               [
                 6,
-                5,
+                4,
                 0,
                 0,
                 0,
@@ -26238,7 +26190,7 @@
               ],
               [
                 1,
-                6,
+                5,
                 0,
                 0,
                 0,
@@ -26246,7 +26198,7 @@
               ],
               [
                 2,
-                6,
+                5,
                 3.87,
                 2,
                 0,
@@ -26254,7 +26206,7 @@
               ],
               [
                 3,
-                6,
+                5,
                 3.73,
                 2,
                 0,
@@ -26262,7 +26214,7 @@
               ],
               [
                 4,
-                6,
+                5,
                 3.64,
                 1,
                 0,
@@ -26270,7 +26222,7 @@
               ],
               [
                 5,
-                6,
+                5,
                 3.03,
                 1,
                 0,
@@ -26278,11 +26230,59 @@
               ],
               [
                 6,
-                6,
+                5,
                 3.54,
                 1,
                 0,
                 1
+              ],
+              [
+                1,
+                6,
+                8.42,
+                2,
+                0,
+                8
+              ],
+              [
+                2,
+                6,
+                4.33,
+                1,
+                1,
+                18
+              ],
+              [
+                3,
+                6,
+                15.08,
+                3,
+                3,
+                17
+              ],
+              [
+                4,
+                6,
+                2.51,
+                1,
+                0,
+                8
+              ],
+              [
+                5,
+                6,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                6,
+                6,
+                0,
+                0,
+                0,
+                2
               ]
             ]
           },
@@ -45952,7 +45952,7 @@
           }
         ]
       },
-      "capturedAt": "2026-12-07T11:29:28Z"
+      "capturedAt": "2026-12-10T18:25:23Z"
     }
   ]
 }
