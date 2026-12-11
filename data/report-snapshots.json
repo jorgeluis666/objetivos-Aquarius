@@ -25874,7 +25874,7 @@
             "ctr": 0.09243697478991597,
             "conversions": 1,
             "costPerConversion": 18.809925,
-            "status": "Habilitada",
+            "status": "En pausa",
             "dailyBudget": 30.67
           },
           {
@@ -25918,7 +25918,7 @@
           "start": "2026-12-01",
           "end": "2026-12-06"
         },
-        "dailyBudget": 156.63,
+        "dailyBudget": 125.96,
         "excluded": [
           {
             "campaign": "Website traffic-Search-33",
@@ -45952,7 +45952,7 @@
           }
         ]
       },
-      "capturedAt": "2026-12-10T18:25:23Z"
+      "capturedAt": "2026-12-11T18:25:28Z"
     }
   ]
 }
