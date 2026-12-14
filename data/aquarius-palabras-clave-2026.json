@@ -38914,8 +38914,7 @@
           "impressions": 59,
           "cost": 10.56,
           "clicks": 6,
-          "conversions": 0,
-          "qualityScore": 7
+          "conversions": 0
         },
         {
           "keyword": "Soluciones de almacenes",
@@ -44087,7 +44086,7 @@
       "driveFileId": "1JJQdks8OAPtCeWVyG0mAylAVoPq8gkXmGyyOPojrmuo",
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-13"
+        "end": "2026-12-14"
       },
       "keywords": [
         {
@@ -58708,8 +58707,7 @@
           "impressions": 8,
           "cost": 0,
           "clicks": 0,
-          "conversions": 0,
-          "qualityScore": 7
+          "conversions": 0
         },
         {
           "keyword": "Soluciones de almacenes",
@@ -63878,7 +63876,7 @@
   "drive": {
     "folderId": "1bhxYOpSsRq2l8W8BGu_fb99-Ur73DdCO",
     "discovery": "apps script",
-    "lastSync": "2026-12-13T23:26:18Z",
+    "lastSync": "2026-12-14T11:29:46Z",
     "files": [
       {
         "id": "17oCEc4yhZfWSY8y_km3IPYb0hmH2VKHBXOi60LvHd0w",
@@ -63893,7 +63891,7 @@
       {
         "id": "1JJQdks8OAPtCeWVyG0mAylAVoPq8gkXmGyyOPojrmuo",
         "name": "Aquarius KW diciembre 2026",
-        "modifiedTime": "2026-12-13T23:11:44.695Z"
+        "modifiedTime": "2026-12-14T11:11:58.938Z"
       },
       {
         "id": "1LZ9RtgZ9O44VdQJ_5JSFGrco1zD8JM5WrhakJjZLlbQ",
@@ -63928,7 +63926,7 @@
       {
         "id": "1CdpbN92kjkzNcxeI4XyHcY2vnmjpx7brbi1KRJVA_P0",
         "name": "Aquarius KW noviembre 2026",
-        "modifiedTime": "2026-12-13T23:10:58.765Z"
+        "modifiedTime": "2026-12-14T11:11:14.504Z"
       },
       {
         "id": "1jWXvL4r3UyYAk3g8kEd6N_0jTnL-fxnL7InNAPil0XI",
