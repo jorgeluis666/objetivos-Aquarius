@@ -38,6 +38,12 @@ function encryptPage(html, password) {
 
 function main() {
   let html = readFile('index.html');
+
+  // Núcleo compartido (tablero-nucleo): módulos como GA4, iguales en todos los tableros. El workflow lo
+  // descarga en nucleo/; sin él (un build local) el tablero sale sin esos módulos.
+  const nucleo = path.join(ROOT, 'nucleo', 'build', 'incrustar.cjs');
+  if (fs.existsSync(nucleo)) html = require(nucleo)(html, ROOT);
+  else console.warn('[build] sin nucleo/: el tablero sale sin los módulos del núcleo');
   const visibility = JSON.stringify(require('./visibility-reader').read(ROOT)).replace(/</g, '\\u003c');
   html = html.replace('</head>', () => `<script>window.NEXUS_ADS_VISIBILITY = ${visibility};</script></head>`);
   // Al incrustar el CSS la ruta pasa a resolverse desde dist/index.html,

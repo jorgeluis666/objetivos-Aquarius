@@ -791,6 +791,7 @@ button.topbar-pill[aria-expanded="true"] .status-chevron {
 
 /* Palabras Clave tiene su propio boton Actualizar y Usuarios y Claves no usa los informes. */
 body[data-view="view-keywords"] #sync-now,
+body[data-view="view-ga4"] #sync-now,
 body[data-view="view-users"] #sync-now {
   display: none;
 }

@@ -37,6 +37,8 @@
       footer: 'Los leads se guardan en la hoja de Google de la agencia, no en el repositorio',
     },
   };
+  // Vistas de los módulos del núcleo compartido (tablero-nucleo), como GA4.
+  Object.assign(VIEW_META, window.LRModulos?.metas() || {});
 
   function storedView() {
     try {
@@ -74,6 +76,7 @@
     // La barra superior adapta lo que muestra a la vista (el boton Sincronizar no va en todas).
     document.body.dataset.view = viewId;
     saveView(viewId);
+    window.LRModulos?.abrir(viewId);
 
     if (viewId === 'view-projections') window.AquariusProjections?.init();
     if (viewId === 'view-keywords') window.AquariusKeywords?.init();

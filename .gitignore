@@ -11,3 +11,7 @@ __pycache__/
 
 # Private generated PDF attachments
 native-report-output/
+
+# Núcleo compartido: se descarga al publicar, y los datos de sus módulos no se suben (repo público)
+nucleo/
+*.local.json
