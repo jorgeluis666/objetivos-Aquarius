@@ -8362,7 +8362,7 @@
       },
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-29"
+        "end": "2026-12-30"
       },
       "dailyBudget": 125.96,
       "excluded": [
@@ -8627,6 +8627,14 @@
               0
             ],
             [
+              30,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
               1,
               1,
               16.08,
@@ -8852,6 +8860,14 @@
             ],
             [
               29,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              30,
               1,
               0,
               0,
@@ -9091,6 +9107,14 @@
               0
             ],
             [
+              30,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
               1,
               3,
               0,
@@ -9316,6 +9340,14 @@
             ],
             [
               29,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              30,
               3,
               0,
               0,
@@ -9555,6 +9587,14 @@
               0
             ],
             [
+              30,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
               1,
               5,
               0,
@@ -9780,6 +9820,14 @@
             ],
             [
               29,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              30,
               5,
               0,
               0,
@@ -10017,13 +10065,21 @@
               0,
               0,
               0
+            ],
+            [
+              30,
+              6,
+              0,
+              0,
+              0,
+              0
             ]
           ]
         },
         "sourceFile": "Aquarius diario - Diciembre 2026",
         "period": {
           "start": "2026-12-01",
-          "end": "2026-12-29"
+          "end": "2026-12-30"
         }
       }
     }
@@ -10625,22 +10681,22 @@
   "drive": {
     "folderId": "1MBCTlit_mxS6wOXyGsXZL3HcS5SPTEIk",
     "discovery": "apps script",
-    "lastSync": "2026-12-29T23:26:11Z",
+    "lastSync": "2026-12-30T11:29:34Z",
     "files": [
       {
         "id": "1XC1h1GMrZ3jncC6jX8ZDzuulpzxNgkInHxFy2l_jX4U",
         "name": "Aquarius - Diciembre 2026",
-        "modifiedTime": "2026-12-29T23:10:30.019Z"
+        "modifiedTime": "2026-12-30T11:10:09.122Z"
       },
       {
         "id": "1kvfVAUFZok8QZIoJd4gKWj-F8OH7VVSHbmHWOZTTTls",
         "name": "Aquarius - Noviembre 2026",
-        "modifiedTime": "2026-12-29T23:09:46.636Z"
+        "modifiedTime": "2026-12-30T11:09:25.211Z"
       },
       {
         "id": "1x7SK7Pjf7d3qPzCKO81050RlXW_uXu1bzgdiwTfGh7s",
         "name": "Aquarius diario - Diciembre 2026",
-        "modifiedTime": "2026-12-29T05:20:12.223Z"
+        "modifiedTime": "2026-12-30T05:20:12.371Z"
       },
       {
         "id": "1bw2qbKbwUAiPYgubFqHyu-pCs8ocBkpod5w8a-tOxeY",
