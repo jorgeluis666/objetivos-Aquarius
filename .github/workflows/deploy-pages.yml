@@ -7,6 +7,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Publicación diaria (07:20 de Lima) para que los módulos del núcleo, como GA4, estén al día.
+  schedule:
+    - cron: '20 12 * * *'
 
 permissions:
   contents: read
@@ -32,6 +35,23 @@ jobs:
         run: |
           npm test
           python3 -m unittest discover -s tests -p 'test*.py'
+
+      # Núcleo compartido (tablero-nucleo): los módulos comunes a todos los tableros, como GA4.
+      # NUCLEO_REF (variable del repo) fija una versión; sin ella, la última de main.
+      - name: Núcleo compartido
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: jorgeluis666/tablero-nucleo
+          ref: ${{ vars.NUCLEO_REF || 'main' }}
+          path: nucleo
+
+      # Datos de los módulos del núcleo. Quedan en *.local.json (ignorados) y viajan solo dentro del HTML
+      # cifrado. Sin sus secrets el módulo muestra cómo conectarlo; nunca para la publicación.
+      - name: Datos del núcleo (GA4)
+        env:
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS }}
+        run: node nucleo/scripts/datos.mjs
 
       - name: Build
         env:

@@ -1,0 +1,8 @@
+{
+  "marca": "Aquarius",
+  "moneda": "S/.",
+  "modulos": {
+    "ga4": { "activo": true, "descripcion": "Tráfico del sitio web" },
+    "utm": { "activo": false }
+  }
+}

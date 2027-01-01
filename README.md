@@ -402,6 +402,29 @@ secret y dentro del HTML cifrado con `AQ_PAGE_PASSWORD`. Para cambiarlo: ejecuta
 actualizar `AQ_CRM_TOKEN`. Si se edita el script, hay que publicar una version nueva de la implementacion
 (Implementar > Gestionar implementaciones) para que la URL use el codigo nuevo.
 
+## GA4 (modulo del nucleo compartido)
+
+La vista **GA4 · Google Analytics** muestra el trafico del sitio de Aquarius: sesiones, canales, paginas de
+destino, campanas UTM y eventos clave. Su codigo no vive aqui sino en
+[`tablero-nucleo`](https://github.com/jorgeluis666/tablero-nucleo), que comparten los tableros de la agencia: una
+mejora se hace alli una vez y llega a este tablero en su siguiente publicacion (todos los dias a las 07:20 de Lima,
+o al publicar a mano).
+
+`tablero.config.json` elige los modulos. Hoy: `ga4` prendido y `utm` (Enlaces UTM) apagado.
+
+### Conectar el GA4 de Aquarius (una sola vez)
+
+1. Google Cloud: una cuenta de servicio con la **Google Analytics Data API** habilitada en su proyecto, y su clave
+   JSON. La misma cuenta sirve para todas las marcas.
+2. GA4 de Aquarius > Administrar > Gestion de acceso a la propiedad: agregar el correo de esa cuenta con el rol
+   **Lector**.
+3. GitHub > Settings > Secrets and variables > Actions, crear `GA4_PROPERTY_ID` (el numero de Administrar >
+   Detalles de la propiedad, no el `G-XXXX`) y `GA4_CREDENTIALS` (el JSON completo).
+4. Actions > Publicar en GitHub Pages > Run workflow.
+
+Sin los secrets el tablero se publica igual y la vista explica como conectarlo. Los datos se leen al publicar y
+solo viajan dentro del HTML cifrado: `nucleo/` y `*.local.json` estan en `.gitignore`.
+
 ## Fuente de datos
 
 El tablero se arma desde la carpeta de Google Drive **02 Google Ads**:
